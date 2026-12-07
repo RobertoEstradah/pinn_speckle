@@ -1,0 +1,23 @@
+{
+  "checkpoints/cosine_seed42.pt": "03fcd8f09ec333239f5971a337e8177cb0e9fc554fe6e0f452d3511dc328aefc",
+  "checkpoints/cosine_seed43.pt": "dc47e98e71deb400070041aa47ade1b775a3eee561605fdb789fdc629915cb26",
+  "checkpoints/cosine_seed44.pt": "396e4e5d54fc2d2676a87529aab1657b0781bf0f153d127f5cf1688a90060260",
+  "checkpoints/cosine_seed45.pt": "2cab620a9ce1c769c5d08b8b4b55227feb37073da7bce564e7d6b16b54358915",
+  "checkpoints/cosine_seed46.pt": "d580b711606d3dee23f05b4ad6d47fe0fc1c6c925b07b229b22ec68d7c612a4e",
+  "checkpoints/sine_seed42.pt": "a0e5f39ff6dfedb65a758dd959c57ae994819236dbbc83c8f162a6a42aae5fe1",
+  "checkpoints/sine_seed43.pt": "16d47f491e0f4694a5a26631db2f2dbdc1cb8ffcdf026c0426b7981bf1da46a4",
+  "checkpoints/sine_seed44.pt": "7076e38a5242a71b6df5eaae23187093adc210e5cc9514840fc6d7e52741a7bb",
+  "checkpoints/sine_seed45.pt": "f5741bb7e403c5f8f73202fd7c76f3105b34e2b74f0fc48a951c514424ba4563",
+  "checkpoints/sine_seed46.pt": "6ab9d25ca08fb8bc5b58afecbccefd4388e6f4c5cfd31e5d4982151b74bd2731",
+  "convergencia_coseno.png": "b611e9fb8922d6d06fde7c8ea8fa59e77b73ed0a0a16df9ab83a85f25023ad8c",
+  "convergencia_seno.png": "8e9932613cf2c3c0996f02805eec31a3159709c92e727ad4401d1d6844f351ae",
+  "error_absoluto.png": "580407ae416f8c27e003004fb0a820a1ee470254a58da3d49bada950ff3815c3",
+  "fase_adam.png": "c7f08eebd767188f7d6df0d1ad83acde403ba40de1232e98a93ebc43213d01a6",
+  "history.json": "cbe4fc58fba70e1dc8a3418b037b4a44129dad5cd3d9c7e5e5d399d7704362ab",
+  "l2_por_semilla.png": "8f3d7d71153056826c781603104a320b8554caf98ecb144cdda18d36a1c4c744",
+  "metrics.json": "fe659baf0c7f83186066b2400bbf6ebac274e8c3b415f61c46b813297fdf52aa",
+  "residuo_coseno.png": "36516be72877236b276c6c4760f1610f5f9cb742638d2abd176012b8a93d34e1",
+  "residuo_seno.png": "ab2d58d1b9ddf92e017efe68c51db3245ecc3f40abbc72abb74497a2cbd02092",
+  "solucion_coseno.png": "d1b4109cf1ece0d8ea218f3e14eddbc3565afc85d047ebb740f0173c82701887",
+  "solucion_seno.png": "aaccc55e76ec45c60fe5d5108f7abf062f524b76465d1671031e1650615165d5"
+}

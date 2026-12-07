@@ -1,0 +1,10 @@
+{
+  "producer_script": "notebooks/exploracion/nb02_desde_cero_ablacion.py",
+  "bitacora": "documentation/project/apuntes/bitacora_nb02_desde_cero.md (E4, E7)",
+  "note": "Corridas del 2026-12-04 al 2026-12-06 (E4); copiadas sin reentrenar el 2026-12-06. Base = configuracion del NB02 (lbfgs_max_iter=1000) sin determinismo forzado; semillas 43-46 iguales al NB02, semilla 42 distinta (E7).",
+  "n_runs": 120,
+  "sha256": {
+    "ablacion_runs.json": "ad857e96301305683bdc91395fcc8cf92eb2631173bdbf4a8ba7324426b9cff3",
+    "ablacion_script_snapshot.py": "e3057a31857da8c4c08891774ecff2433e08e6f059caac0c0aa280d7208b35a4"
+  }
+}

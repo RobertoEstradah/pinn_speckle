@@ -1,0 +1,10 @@
+{
+  "producer_script": "notebooks/exploracion/nb01_desde_cero_ablacion.py",
+  "bitacora": "documentation/project/apuntes/bitacora_nb01_desde_cero.md (E12, E16)",
+  "note": "Corridas de 2026-11-14 (E12) y E16; copiadas sin reentrenar el 2026-12-05. Base = configuracion del NB01 con lbfgs_max_iter=2000 y sin determinismo forzado; coincide con NB01 (E17) dentro del ruido.",
+  "n_runs": 140,
+  "sha256": {
+    "ablacion_runs.json": "1b82105f390d1e505bd3a4969ef98797be385ebc48a6b7c0424d64e48669a3a0",
+    "ablacion_script_snapshot.py": "e4bdb10cc6f9822b4a489444ac0c85e9281c5f14f9d2aea7a31587e0c2a914fb"
+  }
+}
