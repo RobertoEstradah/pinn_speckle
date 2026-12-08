@@ -1,0 +1,18 @@
+{
+  "producer_script": "notebooks/exploracion/nb02b_desde_cero_ablacion.py",
+  "bitacora": "documentation/project/apuntes/bitacora_nb02b_desde_cero.md (E7, E10)",
+  "note": "Corridas del 2026-12-06 al 2026-12-07 (E10); copiadas sin reentrenar el 2026-12-07. Base = configuracion del notebook (E4, lbfgs_max_iter=1000) con determinismo forzado; la corrida (base, 42) reprodujo el L2 del notebook.",
+  "n_runs": 110,
+  "c_debil": {
+    "producer_script": "notebooks/exploracion/nb02b_desde_cero_c_debil.py",
+    "bitacora": "documentation/project/apuntes/bitacora_nb02b_desde_cero.md (E6)",
+    "note": "Control C debil de la comparacion A/B/C: la red modal de C con Cauchy como penalizacion. Corridas del 2026-12-04 (E6); copiadas sin reentrenar el 2026-12-07. Sus checkpoints quedan en results/_exploracion/nb02b_desde_cero/c_debil/ y en el respaldo externo.",
+    "n_runs": 5
+  },
+  "sha256": {
+    "ablacion_runs.json": "a726d9af20a81dfd0b05367601fd6968c349b274750a10008dd7936cb59f283b",
+    "ablacion_script_snapshot.py": "6c1a5c6e164e7854d4606a530ec4bb6944b1d71f6737cabd616caf62d9cebe09",
+    "c_debil_runs.json": "7e7a82193b827f56297a1074e849bb1f01d34bd12e14e430079ebb85c9f77be3",
+    "c_debil_script_snapshot.py": "318a20e5bcfb2080922c76746bb4fef867f1f3b9f75d979d2955bca0132b6f70"
+  }
+}
