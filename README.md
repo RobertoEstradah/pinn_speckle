@@ -82,11 +82,6 @@ $env:NB01_MODE = "LOAD_ONLY"
 jupyter notebook notebooks/01_helmholtz_1d_pinn_siren_validation.ipynb
 ```
 
-De 03 sólo se publican los cinco checkpoints del puente; los 40 de los
-controles y de la comparación no. Por eso `LOAD_ONLY` de 03 carga las redes del
-puente y se detiene en la celda de los controles, antes de la evaluación. Las
-métricas de todas las redes están en `results/nb02b/metrics.json`.
-
 ## Alcance
 
 - Medio homogéneo y soluciones analíticas conocidas; no hay datos
